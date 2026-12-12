@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to ACA Perambur Ministries. Join us for worship, prayer, fellowship and community.">
+  <meta name="theme-color" content="#071a35">
+  <title>ACA Perambur Ministries | Welcome</title>
+  <style>
+    :root {
+      --navy: #071a35;
+      --navy-2: #0d2b52;
+      --blue: #174574;
+      --gold: #c9a96e;
+      --gold-light: #ead8b5;
+      --white: #ffffff;
+      --cream: #f7f8fb;
+      --ink: #172338;
+      --muted: #64748b;
+      --line: #e4e9f0;
+      --shadow: 0 18px 55px rgba(7, 26, 53, .12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(1160px, calc(100% - 44px)); margin: 0 auto; }
+    .topbar {
+      background: #041126;
+      color: #dbe5f2;
+      font-size: .82rem;
+      letter-spacing: .04em;
+    }
+    .topbar-inner { min-height: 38px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .topbar a { color: var(--gold-light); }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(228,233,240,.85);
+    }
+    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: flex; align-items: center; gap: 13px; min-width: 0; }
+    .brand-mark {
+      width: 44px; height: 44px; flex: 0 0 44px; display: grid; place-items: center;
+      color: var(--gold); background: var(--navy); border: 1px solid rgba(201,169,110,.65);
+      border-radius: 50%; font-family: Georgia, serif; font-size: 1.35rem;
+    }
+    .brand-name { color: var(--navy); font-family: Georgia, "Times New Roman", serif; font-size: 1.04rem; font-weight: 700; line-height: 1.15; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 600; }
+    .nav-links { display: flex; align-items: center; gap: 27px; color: #334155; font-size: .9rem; font-weight: 600; }
+    .nav-links a:hover { color: #a17c3d; }
+    .nav-cta, .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      border-radius: 4px; padding: 13px 20px; font-weight: 700; font-size: .88rem;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .nav-cta, .btn-gold { background: var(--gold); color: #101d30; }
+    .nav-cta:hover, .btn:hover { transform: translateY(-2px); }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: white; color: var(--navy); padding: 9px 12px; border-radius: 4px; }
+    .hero {
+      position: relative; overflow: hidden; min-height: 650px; display: flex; align-items: center;
+      color: white; background:
+        radial-gradient(ellipse at 78% 28%, rgba(201,169,110,.23), transparent 34%),
+        linear-gradient(115deg, rgba(4,17,38,.98) 0%, rgba(7,26,53,.94) 52%, rgba(13,43,82,.82) 100%);
+    }
+    .hero::before, .hero::after { content: ""; position: absolute; pointer-events: none; border: 1px solid rgba(234,216,181,.18); transform: rotate(45deg); }
+    .hero::before { width: 520px; height: 520px; right: -90px; top: 70px; }
+    .hero::after { width: 360px; height: 360px; right: -10px; top: 150px; border-color: rgba(234,216,181,.11); }
+    .hero-content { position: relative; z-index: 1; max-width: 720px; padding: 105px 0 120px; }
+    .eyebrow { display: flex; align-items: center; gap: 12px; color: var(--gold-light); font-size: .76rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 38px; height: 1px; background: var(--gold); }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+    h1 { margin: 22px 0 20px; max-width: 720px; font-size: clamp(3rem, 7vw, 5.8rem); line-height: 1.03; letter-spacing: -.045em; }
+    h1 em { color: var(--gold-light); font-style: normal; }
+    .hero-copy { max-width: 570px; color: #d4deeb; font-size: 1.08rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 34px; }
+    .btn-outline { border: 1px solid rgba(255,255,255,.45); color: white; background: transparent; }
+    .hero-note { margin-top: 55px; color: #b8c6d8; font-size: .83rem; letter-spacing: .04em; }
+    .hero-note strong { color: var(--gold-light); font-weight: 600; }
+    .intro-strip { background: var(--gold); color: #14233a; }
+    .intro-inner { display: flex; justify-content: space-between; align-items: center; gap: 25px; padding: 20px 0; }
+    .intro-inner p { margin: 0; font-family: Georgia, serif; font-size: 1.18rem; }
+    .intro-inner a { font-size: .83rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid rgba(20,35,58,.5); }
+    section { padding: 100px 0; }
+    .section-kicker { color: #a17c3d; font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+    .section-heading { max-width: 680px; margin: 12px 0 18px; color: var(--navy); font-size: clamp(2.25rem, 4vw, 3.6rem); line-height: 1.12; letter-spacing: -.03em; }
+    .section-copy { max-width: 650px; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 75px; align-items: center; }
+    .about-art {
+      min-height: 430px; position: relative; overflow: hidden; border-radius: 3px;
+      background: linear-gradient(145deg, #0a2142, #174574);
+      box-shadow: var(--shadow); display: grid; place-items: center;
+    }
+    .about-art::before { content: ""; position: absolute; inset: 28px; border: 1px solid rgba(234,216,181,.4); }
+    .cross-art { position: relative; width: 118px; height: 190px; }
+    .cross-art::before, .cross-art::after { content: ""; position: absolute; background: linear-gradient(90deg, #b18d54, #f0ddb7, #b18d54); box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    .cross-art::before { width: 18px; height: 190px; left: 50px; top: 0; }
+    .cross-art::after { width: 118px; height: 18px; left: 0; top: 48px; }
+    .art-caption { position: absolute; bottom: 48px; color: #ead8b5; letter-spacing: .24em; text-transform: uppercase; font-size: .7rem; }
+    .about-points { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 32px; }
+    .point { border-top: 1px solid var(--line); padding-top: 15px; }
+    .point strong { display: block; color: var(--navy); font-family: Georgia, serif; font-size: 1.12rem; font-weight: 500; }
+    .point span { color: var(--muted); font-size: .86rem; }
+    .services { background: var(--cream); }
+    .center { text-align: center; margin-left: auto; margin-right: auto; }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+    .service-card { background: white; padding: 34px 30px; border: 1px solid var(--line); box-shadow: 0 8px 30px rgba(7,26,53,.04); }
+    .service-icon { width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid #e5d4b3; color: #a17c3d; border-radius: 50%; font-size: 1.2rem; }
+    .service-card h3 { margin: 20px 0 8px; color: var(--navy); font-size: 1.45rem; }
+    .service-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .service-time { display: inline-block; margin-top: 20px; color: #9a7437; font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .quote-section { padding: 85px 0; color: white; background: var(--navy); text-align: center; }
+    .quote-mark { color: var(--gold); font-family: Georgia, serif; font-size: 4rem; line-height: .7; }
+    .quote-section blockquote { max-width: 850px; margin: 22px auto; font-family: Georgia, serif; font-size: clamp(1.7rem, 3.5vw, 2.7rem); line-height: 1.35; }
+    .quote-section cite { color: var(--gold-light); font-size: .78rem; font-style: normal; letter-spacing: .16em; text-transform: uppercase; }
+    .ministries-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 42px; }
+    .ministry { padding: 27px; border: 1px solid var(--line); }
+    .ministry small { color: #a17c3d; font-weight: 800; letter-spacing: .12em; }
+    .ministry h3 { color: var(--navy); font-size: 1.35rem; margin: 9px 0; }
+    .ministry p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .contact { background: var(--cream); }
+    .contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; align-items: start; }
+    .contact-panel { background: var(--navy); color: white; padding: 38px; box-shadow: var(--shadow); }
+    .contact-panel h3 { margin: 0 0 24px; color: var(--gold-light); font-size: 1.8rem; }
+    .contact-item { padding: 15px 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .contact-item small { display: block; color: var(--gold-light); text-transform: uppercase; letter-spacing: .12em; font-size: .68rem; font-weight: 800; }
+    .contact-item span, .contact-item a { display: block; margin-top: 5px; color: #e2eaf4; }
+    .contact-note { color: var(--muted); font-size: .9rem; margin-top: 18px; }
+    footer { background: #041126; color: #b9c7d8; padding: 28px 0; font-size: .82rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    footer strong { color: white; }
+    @media (max-width: 900px) {
+      .nav-links { gap: 15px; font-size: .82rem; }
+      .nav-cta { display: none; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 42px; }
+      .about-art { min-height: 350px; }
+    }
+    @media (max-width: 700px) {
+      .topbar-inner { justify-content: center; text-align: center; }
+      .topbar-inner span:last-child { display: none; }
+      .nav { min-height: 72px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none; position: absolute; left: 0; right: 0; top: 72px; padding: 18px 22px 24px;
+        background: white; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .hero { min-height: 590px; }
+      .hero-content { padding: 82px 0 88px; }
+      .hero::before { right: -300px; }
+      .hero::after { right: -230px; }
+      section { padding: 75px 0; }
+      .intro-inner { align-items: flex-start; flex-direction: column; }
+      .service-grid, .ministries-grid { grid-template-columns: 1fr; }
+      .about-points { gap: 14px; }
+      .contact-panel { padding: 28px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace the sample contact details and service information before publishing. -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>ACA PERAMBUR MINISTRIES</span>
+      <span>Growing in faith · Serving in love</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="ACA Perambur Ministries home">
+        <span class="brand-mark">✦</span>
+        <span class="brand-name">ACA Perambur Ministries<span class="brand-sub">Faith · Fellowship · Service</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">Menu ☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#worship">Worship</a>
+        <a href="#ministries">Ministries</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#worship">Plan Your Visit <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">A place to belong</div>
+          <h1>Faith that inspires.<br><em>Love that welcomes.</em></h1>
+          <p class="hero-copy">Welcome to ACA Perambur Ministries. We are a community seeking to grow in faith, encourage one another and share the love of Christ with everyone.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#worship">Join Us for Worship <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#about">Discover Our Church</a>
+          </div>
+          <p class="hero-note"><strong>YOU ARE WELCOME HERE.</strong> Come as you are. There is a place for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="intro-strip">
+      <div class="container intro-inner">
+        <p>“Let all that you do be done in love.” — 1 Corinthians 16:14</p>
+        <a href="#contact">We would love to meet you ↗</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-label="Decorative gold cross on a navy background" role="img">
+          <div class="cross-art"></div>
+          <div class="art-caption">Christ at the centre</div>
+        </div>
+        <div>
+          <div class="section-kicker">Who we are</div>
+          <h2 class="section-heading">A community rooted in faith and built on love.</h2>
+          <p class="section-copy">ACA Perambur Ministries is a place to worship, find encouragement and build meaningful relationships. Whether you are exploring faith or have been part of a church family for years, we invite you to journey with us.</p>
+          <div class="about-points">
+            <div class="point"><strong>Worship</strong><span>Gathering to honour God</span></div>
+            <div class="point"><strong>Community</strong><span>Growing together in fellowship</span></div>
+            <div class="point"><strong>Prayer</strong><span>Seeking God together</span></div>
+            <div class="point"><strong>Service</strong><span>Sharing hope through action</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="worship">
+      <div class="container">
+        <div class="section-kicker center">Come worship with us</div>
+        <h2 class="section-heading center">There is a seat for you.</h2>
+        <p class="section-copy center">Join us as we come together in worship, prayer and fellowship. Please confirm the latest schedule with the ministry before visiting.</p>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">✧</div>
+            <h3>Sunday Worship</h3>
+            <p>A time of praise, biblical teaching and fellowship for the whole church family.</p>
+            <span class="service-time">Add Sunday time</span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">☼</div>
+            <h3>Prayer Gathering</h3>
+            <p>Come together in prayer, encouragement and a shared hope in God.</p>
+            <span class="service-time">Add prayer day & time</span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">♡</div>
+            <h3>Special Meetings</h3>
+            <p>Stay connected for worship nights, celebrations and ministry events.</p>
+            <span class="service-time">See announcements</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="container">
+        <div class="quote-mark">“</div>
+        <blockquote>For where two or three gather in my name, there am I with them.</blockquote>
+        <cite>Matthew 18:20</cite>
+      </div>
+    </section>
+
+    <section id="ministries">
+      <div class="container">
+        <div class="section-kicker">Life together</div>
+        <h2 class="section-heading">Discover ways to connect.</h2>
+        <p class="section-copy">Church is more than a Sunday gathering. It is a family where we learn, serve and care for one another.</p>
+        <div class="ministries-grid">
+          <article class="ministry"><small>01 / GROW</small><h3>Bible & Discipleship</h3><p>Growing deeper in Scripture and learning to live out our faith.</p></article>
+          <article class="ministry"><small>02 / PRAY</small><h3>Prayer & Fellowship</h3><p>Encouraging one another and bringing our needs before God.</p></article>
+          <article class="ministry"><small>03 / SERVE</small><h3>Community Outreach</h3><p>Sharing kindness, practical support and hope with our community.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">Get in touch</div>
+          <h2 class="section-heading">We look forward to welcoming you.</h2>
+          <p class="section-copy">Have a question, need prayer or want to know more about a gathering? Reach out to ACA Perambur Ministries. We would be glad to hear from you.</p>
+          <p class="contact-note">Please update the sample details in the contact panel with your church's official information before publishing.</p>
+        </div>
+        <div class="contact-panel">
+          <h3>Visit & Connect</h3>
+          <div class="contact-item"><small>Church address</small><span>ADD YOUR FULL CHURCH ADDRESS, PERAMBUR, CHENNAI</span></div>
+          <div class="contact-item"><small>Phone</small><a href="tel:+910000000000">ADD YOUR CHURCH PHONE NUMBER</a></div>
+          <div class="contact-item"><small>Email</small><a href="mailto:yourchurch@example.com">ADD YOUR CHURCH EMAIL</a></div>
+          <div class="contact-item"><small>Service timings</small><span>ADD YOUR CONFIRMED SERVICE DAYS & TIMES</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <strong>ACA Perambur Ministries</strong>. All rights reserved.</span>
+      <span>Faith · Fellowship · Service</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "Close ✕" : "Menu ☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "Menu ☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
