@@ -1,33 +1,30 @@
-# ACA Perambur Ministries — Church Landing Page
+# ACA Perambur Ministries — Premium Church Website
 
-A responsive, single-file church website built with HTML, CSS and JavaScript. No build tools or paid hosting are required.
+Multi-page responsive website inspired by the supplied reference designs.
 
-## Preview locally
-1. Extract the ZIP file.
-2. Open `index.html` in a web browser.
+## Files
+- `index.html` — Home
+- `articles.html` — Articles
+- `about.html` — About Us
+- `timings.html` — Service Timings
+- `sermons.html` — Sermons & Media
+- `donations.html` — Donations
+- `contact.html` — Contact Us
+- `styles.css` — Shared navy, cream and gold styling
+- `script.js` — Mobile navigation and demo form messages
 
-## Publish with GitHub Pages
-1. Sign in at https://github.com/.
-2. Create a **public** repository (for example, `aca-perambur-ministries`).
-3. Upload `index.html` to the repository root. (You can also upload this README.)
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then click **Save**.
-7. Wait a minute or two. GitHub will show the published website URL in the Pages section.
+## Publish to your existing GitHub repository
+1. Download and extract this ZIP.
+2. Open your existing repository: https://github.com/acaperamburministries26-eng/my-landing-page-
+3. Click **Add file → Upload files**.
+4. Upload all 9 files from this folder (the seven HTML files, `styles.css`, and `script.js`). You may also upload `README.md`.
+5. Commit changes to the `main` branch.
+6. GitHub Pages should continue deploying from `main` / `/(root)`.
 
-The URL will usually look like:
-`https://YOUR-GITHUB-USERNAME.github.io/aca-perambur-ministries/`
-
-## IMPORTANT: update before publishing
-Search in `index.html` for these sample placeholders and replace them with confirmed church details:
-- `ADD YOUR FULL CHURCH ADDRESS, PERAMBUR, CHENNAI`
-- `ADD YOUR CHURCH PHONE NUMBER`
-- `ADD YOUR CHURCH EMAIL`
-- `ADD YOUR CONFIRMED SERVICE DAYS & TIMES`
-- `Add Sunday time`
-- `Add prayer day & time`
-
-The website currently uses general welcome copy and does not claim specific church history, service schedules, phone numbers, email addresses or ministry programmes. Add only details approved by the church.
-
-## Edit the website
-Open `index.html` in any text editor (such as VS Code or Notepad). The CSS is inside the `<style>` section and the page content is inside `<body>`.
+## Important before going live
+- Confirm service times and ministry details.
+- Replace placeholder contact information with the official church phone, email and exact address.
+- Add official YouTube sermon URLs.
+- Add only verified UPI QR and bank details. The donation page intentionally does not invent payment credentials.
+- The prayer and praise forms are front-end demos only; connect them to a church email/form backend before collecting submissions.
+- Photos load from Unsplash URLs, so an internet connection is needed to display them.
